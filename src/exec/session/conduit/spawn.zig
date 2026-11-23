@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Detached daemon auto-spawn, shared by the resident CLIs.
 //!
 //! The warm path only pays off if a daemon is running, but an agent's reflex is

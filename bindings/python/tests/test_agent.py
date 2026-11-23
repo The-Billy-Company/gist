@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """The agent / code-place adapter maps one request shape (plan step 5).
 
 `request_from_tool` is the single seam that turns a tool-boundary payload —

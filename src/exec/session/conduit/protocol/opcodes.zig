@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The typed frame — what an opcode means, and how one crosses the socket.
 //!
 //! `wire.zig` owns the opcode-agnostic half of the grammar (the `[u32 len]

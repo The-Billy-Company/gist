@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The request codec — how a search crosses the socket.
 //!
 //! Two opcodes carry every warm request: `query` (the unscoped classic) and

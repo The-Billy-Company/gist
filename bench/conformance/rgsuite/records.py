@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist ⇄ ripgrep differential proof for three surfaces a mined rg suite cannot reach.
 
 `run.py` replays ripgrep's *own* integration tests, which is a strong proof of the

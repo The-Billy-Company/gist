@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Measurement lanes for the gist evaluation matrix — the OPERATIONAL ENVELOPE.
 
 Cold/warm query dominance and rg drop-in correctness are the Dominance-and-Fit

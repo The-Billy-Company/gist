@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident client — best-effort daemon auto-spawn.
 //!
 //! The warm path only pays off if a daemon is actually running, but an agent's

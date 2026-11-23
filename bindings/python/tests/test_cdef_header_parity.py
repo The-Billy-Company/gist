@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Every function `gist._native.CDEF` declares must be spelled as `gist.h` spells it.
 
 The mirror is hand-maintained and cffi resolves an ABI-mode symbol lazily — so a

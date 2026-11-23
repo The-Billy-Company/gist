@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 /* gist — the search product's C ABI.
  *
  * Session, exact-plane pull cursor, trigram primitive, and the rank producer

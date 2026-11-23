@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 r"""gist INDEXED-PCRE2 correctness — differential vs an INDEPENDENT engine (Python `re`).
 
 gist is (as far as we know) the only tool that runs PCRE2 *behind a trigram/shadow

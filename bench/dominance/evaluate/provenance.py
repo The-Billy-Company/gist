@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Reproducibility provenance for a gist evaluation bundle.
 
 A performance number is only evidence if a third party can say *on what*. This

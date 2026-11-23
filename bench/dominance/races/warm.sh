@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist vs the field — WARM head-to-head: gist's resident RAM index (the
 # long-lived agent-session model) vs every unindexed scanner at its warm fastest.
 #

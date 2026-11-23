@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist status — read-only introspection of the persisted index.
 //!
 //! The question this answers, that no search verb should have to: *am I ready to

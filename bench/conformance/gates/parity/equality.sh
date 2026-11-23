@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist ≡ rg equality oracle.
 #
 # Builds the gist index, has it emit (per needle) its verified matching-file set

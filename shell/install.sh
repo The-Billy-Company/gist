@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Put gist's manual and completions where each shell already looks.
 #
 # Everything installed here is minted by `gist --generate` from the same flag

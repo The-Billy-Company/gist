@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `--generate` — the man page and the shell completions, minted from the
 //! same table the parser dispatches on.
 //!

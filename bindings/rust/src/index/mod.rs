@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Persisted artifacts: build them, and ask what state they are in.
 //!
 //! Every verb in this crate answers correctly with no artifact at all — the

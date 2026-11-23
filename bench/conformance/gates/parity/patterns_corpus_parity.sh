@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # relate patterns corpus parity — the permanent guard for the multi-pattern
 # surface's contract: `relate patterns` is a DROP-IN for N sequential `gist -l`
 # runs, so it must answer over the same population.

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist no-prefilter regression + race — the permanent guard for patterns that
 # defeat the trigram prefilter (no ≥3 B required literal, no all-≥3 alternation
 # cover), so the unified `ripgrep/` engine's tree-walk falls back to reading and

@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist/sink.vim — results become a quickfix (or location) list as they arrive.
 "
 " Vim's list is the destination every other tool already knows how to drive:

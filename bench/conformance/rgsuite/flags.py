@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist ⇄ ripgrep differential proof for the walk/order/ignore flags rgsuite can't mine.
 
 `run.py` replays ripgrep's *own* mined suite, but that suite exercises almost no

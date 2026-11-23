@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Adverse allocation-failure suite for the C-ABI seam (OOM returns a value, never aborts).
 //!
 //! irregex is a library: the host process owns the heap. So the question this

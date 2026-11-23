@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 # MONOLITHIC: tightly-coupled-protocol — one UDS wire contract (framing, handshake, spawn/reap, eligibility) that fragments if split
 """Persistent resident-session client.
 

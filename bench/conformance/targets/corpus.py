@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The conformance corpus — generated, not checked in, byte-identical every run.
 
 A cross-target conformance diff is only as good as the tree both binaries read.

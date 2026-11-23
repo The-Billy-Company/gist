@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Flag-surface conformance: gist vs ripgrep over ripgrep's OWN documented flags.
 
 `run.py` scores the cases ripgrep's integration suite happens to contain. That

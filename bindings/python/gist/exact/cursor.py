@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Idiomatic in-process `Engine` / `Cursor` over the pull-cursor C ABI.
 
 The top-level `gist.search(...)` helpers answer a *one-shot* query and pick a

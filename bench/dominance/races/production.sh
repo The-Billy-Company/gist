@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist — what the PRODUCTION query path admits, and what that costs in wall time.
 #
 # `indexq` measures the planner against csearch's on a shared index: the right

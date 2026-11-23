@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! In-process `Engine` / `Cursor` tests (pull-cursor surface, `native`).
 //!
 //! Proves the warm [`gist::Engine`] + pull [`gist::Cursor`] produce records

@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist/hint.vim — gist's stderr is coaching, so treat it as an offer.
 "
 " A miss prints why it missed and what would probably fix it:

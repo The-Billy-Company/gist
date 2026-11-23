@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! bash, fish, and PowerShell completions.
 //!
 //! Three shells, one rule: **nothing is computed at tab time that could have

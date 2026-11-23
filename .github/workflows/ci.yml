@@ -644,6 +644,18 @@ jobs:
             exit 1
           fi
 
+  copyright:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test the copyright checker
+        run: python3 -m unittest discover -s tools/copyright -p 'test_*.py'
+      - name: Check source copyright headers
+        run: python3 tools/copyright/check.py --root .
+
   release-ready:
     name: release-ready
     # The one check `release.yml`'s preflight polls for on the exact tagged
@@ -653,7 +665,7 @@ jobs:
     # the default `if` on a job would skip this one the moment anything
     # upstream failed, which is exactly the case it has to report on.
     if: always()
-    needs: [engine, python, go, rust, discipline, fmt, certificate, topology, version, changelog]
+    needs: [copyright, engine, python, go, rust, discipline, fmt, certificate, topology, version, changelog]
     runs-on: ubuntu-latest
     steps:
       - name: every required job is green

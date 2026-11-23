@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist certify — Layer H report (portability: the target matrix, executed).
 
 Reads the `portable.json` emitted by `bench/targets/portable.py run` and splices

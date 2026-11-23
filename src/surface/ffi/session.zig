@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist in-process FFI session — the C-ABI search entry.
 //!
 //! `open` / `search` / `close` let a non-Zig host (the Python `cffi` binding,

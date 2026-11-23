@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Warm-client fail-open deadlines — a wedged daemon must not hang the CLI.
 //!
 //! The cold path is always correct; the warm path is a pure accelerator. If a

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — what an idle daemon gives back, and when.
 //!
 //! A warm daemon holds two very different resources. Its resident corpus +

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — the shared state the poll thread and its workers ride.
 //!
 //! ## Concurrency: the poll thread routes, a worker pool answers

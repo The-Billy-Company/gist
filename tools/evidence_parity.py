@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """One scoreable-case total, many manifests — prove they still agree.
 
 `bench/conformance/rgsuite/results.json` is the mined ripgrep replay's single

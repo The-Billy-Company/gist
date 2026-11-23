@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Length-prefixed frame plumbing for the resident daemons.
 //!
 //! One grammar, `[u32 LE len][u8 opcode][payload…]` where `len` counts the

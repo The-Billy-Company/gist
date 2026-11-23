@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist — the CLI executable entrypoint (the `gist` binary).
 //!
 //! The lifecycle verbs — what gist DOES, not which competitor's argv it apes:

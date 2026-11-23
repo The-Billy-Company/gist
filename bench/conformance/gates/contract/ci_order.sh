@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # §15 — the canonical gist CI order: CORRECTNESS gates first, PERFORMANCE last.
 #
 # The rule the audit asked for: a benchmark verdict is only trustworthy once the

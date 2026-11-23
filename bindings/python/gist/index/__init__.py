@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """The persisted trigram index, and whether it can be trusted yet.
 
 `lifecycle` builds and inspects gist's search index and reports what this binary

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist station parity — the permanent guard for searching from INSIDE a tree.
 #
 # One artifact home per checkout means the index, content shard, phantom

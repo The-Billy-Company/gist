@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! vigil — the daemon's wait, the pair it watches, and the bell that cuts it short.
 //!
 //! `loop.zig` is one wait over three kinds of handle: the listener, every

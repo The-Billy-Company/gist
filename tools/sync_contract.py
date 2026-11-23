@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Verify the foreign contracts are reachable as sibling checkouts.
 
 `contract/surface.toml` is ours. `analytic.toml` and `engine.toml` belong to

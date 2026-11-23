@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist `codex` — the exact existence/count tier over the compressed self-index.
 //!
 //! Four verbs over one persisted artifact (`codex.shelf`: the FM-index shelf

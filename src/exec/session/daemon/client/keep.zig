@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The caller's side of the answer keep — ask before computing, offer after.
 //!
 //! A verb that reads the whole corpus to answer one question has nothing left

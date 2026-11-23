@@ -1,3 +1,5 @@
+// Copyright (c) 2026 The Billy Company
+
 // Package exact is the pattern plane: where is this exact pattern, and what does
 // the corpus say about where it is?
 //

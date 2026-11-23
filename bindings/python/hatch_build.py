@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Hatchling build hook: put the `gist` CLI in the wheel, and tag it honestly.
 
 A wheel that contains a native executable is not `py3-none-any`. Claiming

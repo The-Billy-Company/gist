@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident session — how many bytes this machine will lend a daemon.
 //!
 //! One question, deliberately shaped like `watch/budget.zig`'s: how much memory

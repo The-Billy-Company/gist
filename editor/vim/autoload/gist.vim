@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist.vim — the search itself: one pipeline, four ways in.
 "
 " :Gist, :GistRank, :GistFiles and the <Plug> mappings all funnel into

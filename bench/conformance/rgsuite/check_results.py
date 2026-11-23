@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """rgsuite anti-staleness + complete-accounting gate.
 
 The rgsuite README is a human-written summary of `results.json`; the two drifted

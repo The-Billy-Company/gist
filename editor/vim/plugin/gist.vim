@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist.vim — the gist code locator, wired the way Vim already searches.
 "
 " Installed and nothing else done, you get: :grep running gist, :Gist and

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist certify — macroscopic dominance post-processor (Layer A, process-vs-process).
 
 `certify.sh` drives `hyperfine` per regex-class for gist + each field tool and

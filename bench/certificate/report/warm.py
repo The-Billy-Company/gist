@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist certify — warm-tier dominance post-processor (resident daemon).
 
 `certify_warm.sh` drives the resident `gist serve` daemon and dumps one hyperfine

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `gist` — the importable Rust face of the code-search kernel.
 //!
 //! One clean, rg-parity search API over the certified `gist` engine, sharing the

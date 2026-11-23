@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The mirror in `gist::contract` must not drift from `contract/surface.toml`.
 //!
 //! Two claims, both about names this repository authors: what the published

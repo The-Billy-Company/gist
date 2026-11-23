@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Verify, aggregate, and compare gist evaluation bundles.
 
 This is the hermetic half of the evaluator — no timing, no hardware, pure

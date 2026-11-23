@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Gist cold speedup regression gate (principia-style ratios).
 
 Two modes, with floors from `ratio_baseline.json`:

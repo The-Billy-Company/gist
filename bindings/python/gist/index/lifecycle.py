@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Typed lifecycle and capability introspection — gist's trigram index.
 
 Every verb in this package answers correctly with no persisted artifact at all;

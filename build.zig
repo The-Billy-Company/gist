@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist build graph — the product chassis of the irregex ecosystem.
 //!
 //! Ships the `gist` search binary, the session-shaped C-ABI dual artifact

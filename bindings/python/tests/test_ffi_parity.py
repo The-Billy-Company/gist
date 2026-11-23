@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """In-process FFI transport parity.
 
 Proves the cffi transport (`gist/_ffi.py` over `libirgx`) is byte-identical to

@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist/kin.vim — the two questions an exact pattern can't ask.
 "
 " `zig build` puts three binaries on PATH, and the other two answer

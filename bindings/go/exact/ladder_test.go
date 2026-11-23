@@ -1,3 +1,5 @@
+// Copyright (c) 2026 The Billy Company
+
 // What the shared cold tier reports when this package's binary answers it.
 //
 // The tier under test belongs to the substrate — `runtime` spawns the child,

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Line-output parity gate: prove `gist rg -n --no-heading`  ==  `rg -n --no-heading`
 # BYTE-FOR-BYTE, over a frozen corpus.
 #

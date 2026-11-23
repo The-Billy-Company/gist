@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Side-by-side debugger for a single mined test: materialize its fixture, run real `rg` and `gist rg` with the identical argv+stdin, and print both stdouts + exit codes for eyeballing a divergence.
 
 Shares one replay path with the scoreboard (`_oracle`), so what you eyeball here

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # certify_warm.sh — the WARM tier of the Dominance-and-Fit Certificate.
 #
 # The macroscopic Layer A race in certify.sh times gist COLD: a fresh process per

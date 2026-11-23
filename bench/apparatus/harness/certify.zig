@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist bench — `certify`: Layer A of the optimality certificate (the
 //! *microscopic* half). For each regex class it runs gist's real query path
 //! **single-threaded** over the RAM-resident corpus and records, per rep, the

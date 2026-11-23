@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """The engine's `--rank` view, surfaced into Python.
 
 Two layers. The pure layer drives the scrape + schema decode over captured rank rows —

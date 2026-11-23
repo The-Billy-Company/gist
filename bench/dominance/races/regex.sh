@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist vs the field — the REGEX cold head-to-head, every engine on its fastest
 # honest path.
 #

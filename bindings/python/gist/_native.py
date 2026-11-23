@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """In-process cffi transport for the warm search session.
 
 Opens `libgist` in ABI mode through the substrate's loader — no C compiler, dev

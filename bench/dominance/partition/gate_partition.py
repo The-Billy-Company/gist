@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Corpus-partition regression gate — `--docs` vs a hand-assembled `-t` union.
 
 `certify_partition.sh` measures three arms per needle and writes medians only.

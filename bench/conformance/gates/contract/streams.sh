@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist output-stream contract — the permanent guard for the agent-friendly
 # unified engine (`exec/cold/engine/serial.zig` — the sole search engine since the
 # search verb merged into it): query RESULTS (match lines / paths / ranked

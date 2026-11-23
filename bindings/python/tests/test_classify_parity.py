@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Cross-language eligibility parity.
 
 `session.warm_eligible` (a cheap pure-Python predicate on `SearchRequest`) and

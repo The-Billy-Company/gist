@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist enumeration determinism-under-cap oracle.
 #
 # `equality.sh` proves gist ≡ rg on the FULL (uncapped) matching-file set. This

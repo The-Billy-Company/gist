@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """The definition-first view — the one exact verb whose answer is analytic rows.
 
 `--rank` asks a question `grep` cannot express: *which file DEFINES this?* The

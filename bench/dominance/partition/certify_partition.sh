@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # corpus-partition certificate — `gist --docs` vs the union a human hand-assembles.
 #
 # There is no rival flag to race here: no grep-class tool ships a docs/code axis

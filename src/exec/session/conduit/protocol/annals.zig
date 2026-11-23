@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The watcher consult — `changed` · `annals`.
 //!
 //! The `gist index` amend fast path: "which corpus files changed at/after

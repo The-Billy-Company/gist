@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The answer codec — how a served query gets back.
 //!
 //! One `result` frame per mode: `files` carries its own path list, `count` a

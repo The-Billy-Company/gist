@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist bench — per-function micro-profiles for the WARM SESSION tier.
 //!
 //!   zig build -Doptimize=ReleaseFast sessionprof  [-- <dirs…>]  [--reps N]

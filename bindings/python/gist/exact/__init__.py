@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Exact search — where is this pattern, byte for byte.
 
 The rg-shaped half of the binding: `SearchRequest` is the whole query surface

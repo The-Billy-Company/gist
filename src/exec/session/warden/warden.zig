@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident session — the metered allocator a daemon's memory must pass
 //! through.
 //!

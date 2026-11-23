@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # certify_rank.sh — the `--rank` LANE of Layer A (the one output shape rg can't express).
 #
 # `gist <pat>` answers WHERE a pattern appears, ripgrep-identically. `--rank`

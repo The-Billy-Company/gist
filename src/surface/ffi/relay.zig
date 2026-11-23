@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Resident-record → C-record translation.
 //!
 //! The callback boundary owns one reusable submatch buffer. It never owns

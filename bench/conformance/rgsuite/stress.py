@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Robustness lane: does either tool CRASH, HANG, or BLOAT on hostile input?
 
 WHY A FOURTH LANE

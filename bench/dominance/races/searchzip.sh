@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist vs the field — the SEARCH-ZIP (`-z`) cold head-to-head, over a corpus of
 # compressed files, every engine on its transparent-decompression path.
 #

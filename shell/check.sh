@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Judge the generated manual and completions with the tools that consume them.
 #
 # The Zig suite proves the renderers emit what the Surface says. This proves the

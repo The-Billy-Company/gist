@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The in-process `Engine` / `Cursor` surface over the pull-cursor C ABI
 //!, compiled only under the `native` feature.
 //!

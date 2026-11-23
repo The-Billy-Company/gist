@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Typed lifecycle and capability introspection."""
 
 from __future__ import annotations

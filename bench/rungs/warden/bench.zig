@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `warden` — what the resident memory ceiling costs, decomposed.
 //!
 //! The ceiling in `exec/session/warden/` is a SAFETY feature, and a safety

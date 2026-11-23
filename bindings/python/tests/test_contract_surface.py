@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """The mirror in `gist._contract` must not drift from `contract/surface.toml`,
 nor the routed producer from the header that declares it.
 

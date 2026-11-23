@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `gist config` — what is steering this run, and where it came from.
 //!
 //! ripgrep has a configuration file and no way to ask it anything. To find out

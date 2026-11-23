@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Unicode parity gate: prove `gist rg <pat>`  ==  `rg <pat>`  BYTE-FOR-BYTE at
 # ripgrep's DEFAULT (Unicode) semantics, over a frozen multi-script fixture.
 #

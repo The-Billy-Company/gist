@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident session — the Unix-domain-socket wire protocol.
 //!
 //! Length-prefixed framing over a stream socket: `[u32 len][u8 opcode][payload…]`,

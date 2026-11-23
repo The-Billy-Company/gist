@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Pin which `libirgx` this process maps, before anything imports `irgx`.
 
 `libgist` links the engine dynamically and carries a loader-relative rpath, so

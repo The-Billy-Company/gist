@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist certify — scanner-mode + conformance post-processor (Layer I, no index).
 
 THE CLAIM THIS LAYER EXISTS TO SETTLE

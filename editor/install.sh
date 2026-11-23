@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Put the gist plugin where an installed editor already looks.
 #
 # Vim 8 and Neovim both load every directory under `pack/*/start/` with no

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist --schema — the deterministic, machine-readable capability manifest.
 //!
 //! Search compatibility is not prose copied from the parser. The four ripgrep

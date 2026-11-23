@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist vs the field — the COLD / first query (the one unindexed greps used to
 # win), now raced against the *indexed* rivals too.
 #

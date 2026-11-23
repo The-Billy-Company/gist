@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist WARM prefilter parity — the adverse guard for giving the resident session
 # the cold tier's pruning stack (the conjunctive cover plan + the crest sieve).
 #

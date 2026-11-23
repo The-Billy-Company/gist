@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist conjunctive-cover parity — the adverse guard for wiring the CNF planner
 # (the engine's `src/kernel/query/cover.zig`, in the sibling `irregex` package)
 # onto the PRODUCTION query path.

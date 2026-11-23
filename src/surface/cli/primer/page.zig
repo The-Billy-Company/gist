@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The man page, in roff.
 //!
 //! One deliberate departure from every grep manual ever written: the options

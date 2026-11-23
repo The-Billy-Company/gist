@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist, described once — the surface the manual and all four completions are
 //! rendered from.
 //!

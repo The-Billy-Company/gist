@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Gist's own C-ABI data contract for the in-process search session.
 //!
 //! The shared status vocabulary, fault pull, and pattern-semantics bits live

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist `index` — build + persist the trigram index and freshness anchor.
 //!
 //! The one mutating lifecycle action behind the `gist index` verb. Two speeds:

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The zsh completion — the one worth looking at.
 //!
 //! ripgrep's zsh completion is the best in the field and it is **hand-written**:

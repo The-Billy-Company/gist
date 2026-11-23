@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Prove stdin source identity against the actual CLI, cold and daemon-present.
 
 Usage: python3 stdin.py /absolute/path/to/gist

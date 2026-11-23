@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! The answer keep (v8) — `recall` · `recalled` · `retain`.
 //!
 //! The one chapter of this protocol that carries no query grammar at all. A

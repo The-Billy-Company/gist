@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist CLI-shape admission matrix — parity-first, statistically-gated.
 
 `matrix.toml` declares one row per supported CLI shape across the dimensions a

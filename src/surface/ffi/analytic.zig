@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Gist's C-ABI dispatch — one entry, one cursor.
 //!
 //! This module materializes gist's one analytic answer — `rank`, the

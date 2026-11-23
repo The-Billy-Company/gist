@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist ⇄ ripgrep differential proof for the content-transform flags rgsuite can't mine.
 
 `run.py` replays ripgrep's own mined suite over the repo's *plain* source bytes,

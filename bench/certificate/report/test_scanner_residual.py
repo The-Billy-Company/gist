@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Adverse tests for the differential-fuzz residual ratchet (Layer I).
 
 The ratchet exists because the previous gate had exactly two reachable states:

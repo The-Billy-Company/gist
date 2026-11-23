@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Multi-corpus differential sweep: `gist rg` vs real ripgrep on foreign trees.
 
 Every other gate in bench/ measures ONE corpus (a large host monorepo). This

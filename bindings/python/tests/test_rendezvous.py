@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """A long artifact home must not be able to kill the process.
 
 The session's rendezvous path is `<artifact home>/gistd.sock`, and every verb

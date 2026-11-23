@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Interrogating one binary: run the probe slate, get a comparable value back.
 
 Every execution lane — this machine, Rosetta, a foreign-architecture container —

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Runtime mirror of `contract/surface.toml` — this product's own contract.
 
 The package embeds these constants so it has no runtime dependency on a repo

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # scanner_headtohead.sh — gist with NO INDEX vs ripgrep, on ripgrep's home turf.
 #
 # The claim this race exists to test: "gist only wins because it has an index;

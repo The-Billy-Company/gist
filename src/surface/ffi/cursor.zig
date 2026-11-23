@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist in-process FFI — the PULL-cursor surface.
 //!
 //! The rung-3 `open`/`search`/`close` triad (`session.zig`) streams matches to a

@@ -1,3 +1,5 @@
+// Copyright (c) 2026 The Billy Company
+
 // Package index is the lifecycle and introspection of the two persisted
 // artifacts every other verb rides: the trigram index the exact engine prefilters
 // with, and the kinship atlas (plus its codex shelf) the compression verbs sketch

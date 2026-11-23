@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Differential fuzz: randomized (pattern x flags x corpus) triples, rg as oracle.
 
 WHY A THIRD LANE

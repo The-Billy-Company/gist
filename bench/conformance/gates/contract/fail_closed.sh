@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Fail-closed benchmark-wrapper contract gate.
 #
 # Race/certificate timers must force complete output (ugrep's `-l` short-circuits

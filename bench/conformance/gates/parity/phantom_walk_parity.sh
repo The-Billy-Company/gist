@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist phantom-walk parity — the permanent guard for the `tree.map` snapshot's
 # safety claim: the persisted directory-membership snapshot
 # (`src/corpus/index/phantom/treemap.zig`) is an ACCELERATION structure only. It

@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist/args.vim — the command line: how it splits, and what <Tab> knows.
 "
 " Arguments reach gist as an argv list, so there is no shell in the path and

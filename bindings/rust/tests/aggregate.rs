@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Result-side aggregation tests.
 //!
 //! Two layers. The pure layer builds [`Match`] records by hand and drives

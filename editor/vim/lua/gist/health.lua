@@ -1,3 +1,4 @@
+-- Copyright (c) 2026 The Billy Company
 -- :checkhealth gist — Neovim's renderer over the one report.
 --
 -- The findings themselves live in autoload/gist/health.vim so that plain Vim

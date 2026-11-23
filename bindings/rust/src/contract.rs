@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! What this package promises to be called, and what a tool may call it.
 //!
 //! Mirrors this repository's `contract/surface.toml` — the published names and

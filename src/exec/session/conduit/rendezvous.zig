@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Where a client and a resident daemon agree to meet: the filesystem path
 //! behind the session socket, bounded by what the kernel can actually hold.
 //!

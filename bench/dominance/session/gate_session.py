@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist resident-session latency gate.
 
 The warm certificate (`certify_session.sh`) times the honest product path — a

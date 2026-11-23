@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # Freshness filesystem gate — live-tree proof under corpus/README.md's model.
 #
 # The corpus has >1024 indexed files so indexSavingsWorthTable admits the path.

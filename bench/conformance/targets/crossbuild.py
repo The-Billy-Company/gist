@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Hermetic cross-building: one frozen copy of the tree, twenty-two artifacts.
 
 ~10 agents edit this package concurrently, so a ten-minute sweep will sometimes

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Idiomatic in-process Engine/Cursor tests (pull-cursor surface).
 
 Proves the warm `gist.Engine` + pull `gist.Cursor` produce records

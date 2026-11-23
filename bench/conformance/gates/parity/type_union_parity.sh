@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # `-t` selection parity — every type named on the line is in the answer.
 #
 # `-t` is a UNION. `-t go -t py` means "go files or py files", and ripgrep is the

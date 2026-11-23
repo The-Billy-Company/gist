@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Layer H — the portability harness: how many targets gist reaches, and how far.
 
 "ripgrep is more portable" is a claim about a *matrix*, so this measures one.

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist — the product chassis of the irregex ecosystem.
 //!
 //! This package ships the `gist` binary (indexed rg-parity pattern search)

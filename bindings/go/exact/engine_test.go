@@ -1,3 +1,5 @@
+// Copyright (c) 2026 The Billy Company
+
 // In-process Engine/Cursor tests over the pull-cursor C ABI.
 //
 // The oracle is the certified `gist` binary: the test execs `gist --json` over

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Result-side aggregation over GIST matches.
 //!
 //! `search`/`files`/`count` answer *where* a pattern occurs; aggregation

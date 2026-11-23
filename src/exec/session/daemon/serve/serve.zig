@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — `gist serve`.
 //!
 //! Holds one `ResidentSession` warm behind a Unix-domain socket so a persistent

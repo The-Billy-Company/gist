@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — the readiness-multiplexed accept loop.
 //!
 //! One wait set over three kinds of handle: the listener, the worker bell, and

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist index-elision parity — the permanent guard for the unified engine's core
 # safety claim: the persisted trigram index is an ACCELERATION structure only,
 # never a semantic one. `gist <pattern>` uses the index solely to elide *reading*

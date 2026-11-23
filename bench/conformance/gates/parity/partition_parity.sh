@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # corpus-partition parity — the permanent guard for `--docs` / `--code` / `--data`.
 #
 # The Zig suite proves the CLASSIFIER: `genus_test.zig` walks every glob in the

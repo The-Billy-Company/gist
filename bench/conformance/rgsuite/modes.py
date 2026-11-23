@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist ⇄ ripgrep differential proof for the `-U`/`-P` modes rgsuite marks NA/SKIP.
 
 `run.py` replays ripgrep's *own* mined suite, but by design defers `-U`/`--multiline`

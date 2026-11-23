@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """What a cross-compiled artifact actually *is* — read from its own bytes.
 
 A portability certificate that trusts the filename it wrote proves nothing: the

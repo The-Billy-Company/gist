@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist bench — per-function micro-profiles for the flags agents reach for most:
 //! `-i` (ignore-case), `-n` (line-number), `-v` (invert), `-l` (files-with-
 //! matches), `-c` (count), `-o` (only-matching), `-w` (word-regexp), and

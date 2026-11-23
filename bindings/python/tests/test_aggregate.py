@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Result-side aggregation over GIST matches.
 
 Two layers, mirroring the rest of the suite. The pure layer drives `tally`

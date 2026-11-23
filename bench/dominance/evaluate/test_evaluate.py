@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Hermetic tests for the gist evaluator's verification + aggregation core.
 
 These are biased-oracle adverse tests: each derives its expectation from the

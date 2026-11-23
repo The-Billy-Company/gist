@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! `rank` — the one exact-plane verb whose answer is analytic rows.
 //!
 //! Ranking is a *judgment* about matches (a symbol's definition ahead of its two

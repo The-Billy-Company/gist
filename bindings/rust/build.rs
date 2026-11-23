@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Link `libgist` + `libirgx` — only under the opt-in `native` feature.
 //! The default crate is a pure subprocess transport and this script is a
 //! no-op; with `--features native` it resolves the libraries beside the

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # mint.sh — gist's Dominance-and-Fit Certificate: Layers A, H, and I.
 #
 # THIS PACKAGE CERTIFIES WHAT IT BUILDS. gist ships the `gist` binary, so it

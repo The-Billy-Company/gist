@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — how one `query`/`query_ext` frame becomes an answer.
 //!
 //! Everything past the poll thread's triage (`route.zig`): decode the request,

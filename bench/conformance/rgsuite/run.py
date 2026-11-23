@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Differential drop-in proof: replay ripgrep's OWN integration suite against gist's `rg` verb and score it honestly against real ripgrep as the oracle.
 
 For each mined test we materialize its fixture in a throwaway dir, run REAL `rg`

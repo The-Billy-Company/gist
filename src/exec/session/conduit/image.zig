@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Which BUILD is answering — the half of the daemon handshake
 //! `protocol_version` cannot express.
 //!

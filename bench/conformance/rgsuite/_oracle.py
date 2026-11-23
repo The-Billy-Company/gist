@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Shared replay oracle for the rgsuite differential proof.
 
 `run.py` (the scoreboard), `dbg.py` (the single-case inspector), and

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident session — the durable "do not spawn me again" note a daemon
 //! leaves when it will not fit its memory ration.
 //!

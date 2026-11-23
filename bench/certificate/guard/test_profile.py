@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Hermetic tests for what **gist** certifies (`profile.py`).
 
 The vendored gates test the *method*; this file tests the *claim*. Two contracts

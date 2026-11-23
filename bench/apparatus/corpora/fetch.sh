@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # fetch.sh — install the pinned multi-corpus battery into .local/gist-corpora/.
 #
 # Every performance and correctness claim in bench/ was historically measured on

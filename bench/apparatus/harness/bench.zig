@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist bench/verify harness.
 //!
 //!   zig build -Doptimize=ReleaseFast bench  [-- <dirs…>]

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident session — the UDS wire-protocol codec suite.
 //!
 //! Pure encode/decode over byte slices (no socket). Round-trips are lossless;

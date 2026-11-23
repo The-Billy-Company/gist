@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Apples-to-apples index-size accounting.
 
 The README/dossier "30.1 MiB, smaller than csearch's 31.1 MiB" claim compares

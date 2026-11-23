@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — what the poll thread does with one readable client.
 //!
 //! The triage rule is a cost split. A control frame — `hello`/`status`/`ping`/

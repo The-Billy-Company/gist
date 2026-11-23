@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist/health.vim — one honest answer to "is this actually wired up?"
 "
 " Editors are where search integrations quietly stop working: a binary that

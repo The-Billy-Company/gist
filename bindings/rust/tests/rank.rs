@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Ranked-view integration tests.
 //!
 //! The pure row-grammar parse is unit-tested inside `src/contract.rs` (the

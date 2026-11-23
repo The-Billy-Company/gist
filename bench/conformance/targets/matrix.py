@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """The population under measurement: which targets, which queries, which lanes.
 
 Layer H's whole claim is about a *set*, so the set is declared here as data

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Behavioral + rg-parity tests for the importable search API.
 
 These drive the real `gist` binary over a throwaway corpus, so they skip cleanly

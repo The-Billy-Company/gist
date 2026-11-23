@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist_test.vim — headless assertions for the Vim plugin, in Vim and Neovim.
 "
 "   vim  -es      -u NONE -i NONE -S editor/vim/test/gist_test.vim

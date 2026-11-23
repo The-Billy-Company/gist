@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """gist — the importable face of the search product.
 
 Exact search over a tree. Kinship lives in `relate`; composed verbs live in

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Deterministic adversarial corpus generator (the `torture` corpus).
 
 Builds a tree that concentrates every shape known to break file scanners —

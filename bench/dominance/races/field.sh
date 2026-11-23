@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # field.sh — WHO gist races and HOW each rival is invoked. SOURCED, never executed.
 #
 # The apparatus underneath — what the corpus is, how the indexed rivals get an

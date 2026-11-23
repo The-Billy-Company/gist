@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist vs the field — the PCRE cold head-to-head: lookaround + backreferences,
 # the one regex class RE2 engines cannot express at all.
 #

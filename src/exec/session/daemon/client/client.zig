@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident client — the CLI's warm fast path.
 //!
 //! `attempt` is the thin, fail-open bridge between the bare `gist <pattern>`

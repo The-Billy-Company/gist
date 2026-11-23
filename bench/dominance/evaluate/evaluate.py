@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist evaluation matrix — one comprehensive, machine-labeled evaluator.
 
 Replaces the single-machine/single-corpus performance story with a reproducible

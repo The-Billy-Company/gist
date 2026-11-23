@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! gist resident daemon — end-to-end lifecycle over a real Unix socket.
 //!
 //! Spawns `serve.run` on its own OS thread against a throwaway tree, dials it

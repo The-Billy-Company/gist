@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Where ``gist --json`` and the engine's own iterator have to report the same spans.
 
 ``irgx.h`` names ``gist --json`` as the authority for what a match sequence is,

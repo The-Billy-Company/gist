@@ -1,3 +1,4 @@
+// Copyright (c) 2026 The Billy Company
 //! Persistent resident-session client tests.
 //!
 //! Three layers: the pure `warm_eligible` classifier (no binary), fail-open when

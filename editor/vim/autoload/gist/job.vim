@@ -1,3 +1,4 @@
+" Copyright (c) 2026 The Billy Company
 " gist/job.vim — run one argv, hand back whole lines, never block the editor.
 "
 " Three runtimes answer the same call: Neovim's jobstart, Vim 8's job_start,

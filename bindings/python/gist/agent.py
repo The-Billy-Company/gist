@@ -1,3 +1,4 @@
+# Copyright (c) 2026 The Billy Company
 """Agent-facing request mapping.
 
 An assistant operating a user's machine and a coding agent working a repository are the

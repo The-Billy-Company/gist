@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """gist certify — the `--rank` lane report (Layer A, definition-first ranked view).
 
 `certify_rank.sh` captures, per symbol probe: the plain `gist -l` path SET

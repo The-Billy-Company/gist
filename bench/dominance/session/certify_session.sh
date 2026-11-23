@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 The Billy Company
 # gist RESIDENT-SESSION certificate — the honest warm-product path.
 #
 # The cold certificate (`../certify/`) proves gist's fresh-process query is at

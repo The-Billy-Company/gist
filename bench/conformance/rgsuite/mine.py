@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Mine ripgrep's tests/*.rs integration suite into a self-contained, tool- agnostic spec (fixtures + argv + comparison mode) → spec.json.
 
 We use LIVE `rg` as the oracle in run.py, so we deliberately do NOT parse the

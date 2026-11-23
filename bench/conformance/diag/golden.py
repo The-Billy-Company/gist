@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 The Billy Company
 """Diagnostic-template golden harness — the safety net for the assay migration.
 
 Every diagnostic gist/relate/irregex writes to **stderr** (verb-summary lines,
