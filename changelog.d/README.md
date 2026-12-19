@@ -1,35 +1,34 @@
-# `changelog.d/` — towncrier news fragments
+# changelog.d
 
-Per-change fragments for `gist`. They fold into
-[`../CHANGELOG.md`](../CHANGELOG.md) on release build — not something you
-hand-edit into the changelog mid-PR.
+Towncrier news fragments for `gist`. Fragments fold into [`../CHANGELOG.md`](../CHANGELOG.md) on release and become the GitHub Release body verbatim — do not hand-edit `CHANGELOG.md` mid-PR.
 
-```bash
+## Workflow
+
+```sh
 towncrier create +<slug>.<type>.md
 # write the fragment body, then on release:
 towncrier build --version x.y.z
 ```
 
-Fragment shape: `+<slug>.<type>.md`. Write one in the **same PR** as any
-user-visible / API / behavior / perf / security change. Skip only for
-comment-only, format-only, or pure-internal refactors with zero observable
-delta — when unsure, write the fragment.
+Write a fragment in the same PR as any user-visible, API, behavior, performance, or security change. Skip only for comment-only, formatting-only, or internal refactors with zero observable delta.
 
-A fragment's `<type>` is one of `note`, `added`, `changed`, `deprecated`,
-`removed`, `fixed`, `security`. `note` is the odd one: it is the release's
-lede rather than an entry in it — prose that frames the section, rendered
-above every category because towncrier emits types in declaration order. Use
-it at most once per release, for the paragraph someone should read before the
-bullets. Everything under `changelog.d/` becomes the GitHub Release body
-verbatim on tag, so write for the person landing on the release page.
+## Fragment types
 
-Fragments are Markdown and keep their own layout: `wrap = false` in
-[`../towncrier.toml`](../towncrier.toml), so multiple paragraphs, fenced code,
-and lists survive the fold. Match the surrounding document — dash bullets,
-fenced blocks — since the fold lands them in one file with everything else.
+Filenames follow `+<slug>.<type>.md`, where `<type>` is one of:
 
-A relative link is the one thing that does not survive: the fold lands these
-paragraphs in `CHANGELOG.md` at the repository root, so `../tools/x.py` — right
-from this directory — resolves outside the repository there, and the link check
-fails on the release PR rather than on the commit that wrote it. Name the path
-in backticks, or link it absolutely.
+| Type | Use |
+| --- | --- |
+| `note` | Optional release lede rendered above every category (at most once per release) |
+| `added` | New features or flags |
+| `changed` | Behavior or contract changes |
+| `deprecated` | Features scheduled for removal |
+| `removed` | Removed features or flags |
+| `fixed` | Bug fixes |
+| `security` | Security fixes or hardening |
+
+[`../towncrier.toml`](../towncrier.toml) sets `ignore = [".gitkeep", "README.md"]`, so any typoed filename fails the release build loudly instead of being silently dropped.
+
+## Authoring rules
+
+- **Layout is preserved**: `wrap = false` keeps multiple paragraphs, dash bullets, and fenced code blocks intact when folded into `CHANGELOG.md`.
+- **No relative links**: Fragments fold into `CHANGELOG.md` at the repository root, so paths like `../tools/x.py` break on release. Name repo paths in backticks or use absolute URLs.

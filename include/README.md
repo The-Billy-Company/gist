@@ -1,34 +1,23 @@
-# `include/` — public C ABI (`libgist`)
+# include
 
-The flat, versioned header non-Zig hosts compile against. One file:
-[`gist.h`](gist.h). It `#include`s `<irgx.h>` for the substrate (status
-codes, fault pull, row cursor). Implementation lives in
-[`../src/surface/ffi/`](../src/surface/ffi/); `src/root.zig` exports the
-`gist_*` symbols the shared library ships. Link `libgist` and `libirgx`.
+Public C ABI header for `libgist` — one flat, versioned file: [`gist.h`](gist.h).
 
-## What the ABI covers
+Implementation lives in [`../src/surface/ffi/`](../src/surface/ffi/), and [`../src/root.zig`](../src/root.zig) exports the `gist_*` symbols. [`gist.h`](gist.h) `#include`s `<irgx.h>` for shared status codes, pattern-semantics flags, engine/cancel handles, and the `irgx_rows_*` row cursor; consumers link both `libgist` and `libirgx`.
 
-- **Introspection** — `gist_abi_version` (session axis), `gist_trigram_count`.
-  Engine version / PCRE version / schema digest come from `libirgx`.
-- **In-process warm session** — `gist_open` / `gist_search` / `gist_close`.
-- **Pull cursor** — `gist_engine_open` / `gist_search_cursor` / `gist_cursor_*`.
-- **Rank producer** — `gist_run` for `GIST_OP_RANK`, returning an
-  `irgx_rows *` walked by `irgx_rows_*` from `libirgx`. Kinship and
-  sweep are `relate_run` in `relate.h`; compose is `blast_run` in `blast.h`.
+## API surface
 
-Index **build** lifecycle stays a Zig/CLI surface. A session searches the
-live tree; it does not mint a new persisted index.
+- **Introspection** — `gist_abi_version` (session ABI axis) and `gist_trigram_count`. Engine version, PCRE2 version, and schema digest come from `libirgx`.
+- **Callback warm session (push)** — `gist_open`, `gist_search`, and `gist_close` over an opaque `gist_session`, streaming `gist_match` records to a callback.
+- **Pull cursor** — `gist_search_cursor`, `gist_cursor_next`, `gist_cursor_next_batch`, `gist_cursor_matched`, and `gist_cursor_close` over a shared `irgx_engine` and optional `irgx_cancel`.
+- **Rank producer** — `gist_run` with `GIST_OP_RANK`, returning an `irgx_rows *` walked by `irgx_rows_*` from `libirgx`. Kinship and sweep live in `relate.h`; compose lives in `blast.h`.
+
+Index building stays a Zig/CLI surface — the C ABI searches the live tree and never mints a persisted index.
 
 ## Invariants
 
-- Status codes, never abort — a bad pattern returns `IRGX_STALE` /
-  typed failure so the host answers cold.
-- Match-callback pointers are valid only for the duration of the callback.
-- `nroots == 0` means a rootless CWD walk, cold-identical.
-- Bump `gist_abi_version` on any breaking session change; additive symbols do
-  not. The engine plane versions independently via `irgx_abi_version`.
+- **Status codes, never abort**: Unknown flags or struct sizes fail closed with `IRGX_INVALID`; declined or stale tiers return `IRGX_STALE` so the host falls back to the cold subprocess.
+- **Borrowed memory lifetimes**: Callback pointers are valid only during the callback (do not re-enter the session). Pull-cursor `path` and `line` alias the cursor arena until `gist_cursor_close`, while `submatches` alias scratch until the next cursor step.
+- **Rootless walk**: `nroots == 0` walks the current working directory identically to cold `gist`.
+- **Independent version axes**: Bump `gist_abi_version` only on breaking session changes (additive symbols keep it stable). The engine plane versions via `irgx_abi_version` and analytic rows via `irgx_schema_digest`.
 
-Contract pin: `[meta].abi_version` in the sibling kernel checkout's
-`irregex/contract/engine.toml`
-(or set `IRGX_ENGINE_CONTRACT`). Python cffi bindings:
-[`../bindings/python/`](../bindings/python/).
+Contract pin: `[meta].abi_version` in `irregex/contract/engine.toml` (`IRGX_ENGINE_CONTRACT` overrides). Consumed by [`../bindings/`](../bindings/README.md).

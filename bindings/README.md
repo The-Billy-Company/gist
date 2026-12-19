@@ -1,38 +1,23 @@
-# `bindings/` — importable kernel faces
+# bindings
 
-Language packages that speak the **same** `SearchRequest → Match` shape as
-the `gist` CLI.
-They are conveniences over the certified engine — not a second matcher.
+Language packages that expose the same `SearchRequest → Match` contract as the `gist` CLI. They drive the certified engine rather than reimplementing a second matcher.
 
-| Package             | Import / crate                     | Role                                                              |
-| ------------------- | ---------------------------------- | ----------------------------------------------------------------- |
-| [`python/`](python) | `gist` → `import gist` | Gist search + trigram-index lifecycle only; kinship is `relate`   |
-| [`rust/`](rust)     | crate `gist`                       | Same surface for Rust hosts + contract parity tests               |
-| [`go/`](go)         | `github.com/The-Billy-Company/gist/bindings/go` | Pull-cursor cgo binding: warm `Engine`, `context`-driven `Cursor` |
+| Package | Install / Module | Role |
+| --- | --- | --- |
+| [`python/`](python/README.md) | `pip install gist-search` (`import gist`) | Search, `--rank`, and trigram-index lifecycle; platform wheels bundle the native `gist` binary |
+| [`rust/`](rust/README.md) | `cargo add gist-search` (`use gist::…`) | Subprocess search by default, plus optional `--features native` pull-cursor FFI |
+| [`go/`](go/README.md) | `github.com/The-Billy-Company/gist/bindings/go` | Nested `go.mod` (`exact` and `index` packages); pure Go by default, opt-in `-tags irgx_ffi` cgo cursor |
+
+Each package covers search and index lifecycle only. Kinship lives in `relate`, composed verbs in `blast`, and the shared row/transport substrate in `irregex` (`irgx`).
 
 ## Transport ladder
 
-1. **Subprocess** — authoritative; drives the installed `gist` binary.
-2. **UDS warm session** — fail-open accelerator when `gist serve` is up.
-3. **In-process FFI** over `libirgx` — Python cffi, the Rust `native`
-   feature, and the Go cgo binding all ride the pull-cursor C ABI;
-   fail-open, and a bad pattern is a typed error, never a host abort.
+Every binding rides the same three-tier ladder, failing open downward so accelerators never become a second source of truth:
 
-Request options are mirrored from
-`irregex/contract/engine.toml`;
-transports and the tool boundary from
-[`../contract/surface.toml`](../contract/surface.toml); the analytic row plane
-from `irregex/contract/analytic.toml`; kinship grades and
-channels from
-`relate/contract/kinship.toml`.
-Each package's parity suite asserts the mirrors. Widening the request surface
-is a contract change first, bindings second.
+1. **Subprocess (authoritative)** — Runs the `gist` binary with `--json`. Safe by construction: a bad pattern exits the child, never the host.
+2. **UDS warm session (accelerator)** — Talks to a running `gist serve` daemon over a Unix socket and declines to subprocess on any ineligible shape or hiccup.
+3. **In-process FFI (opt-in accelerator)** — Links `libgist` + `libirgx` (`cffi` in Python, `--features native` in Rust, `-tags irgx_ffi` in Go) over the pull-cursor C ABI. Bad patterns return typed errors instead of aborting the host.
 
-## When to edit here
+## Contract authority
 
-- New request options that already landed in `irregex/contract/engine.toml`.
-- Transport failover / session eligibility parity with the CLI.
-- Aggregate helpers (`rank`, `summary`, tool-payload adapters).
-
-Per-language docs: [`python/README.md`](python/README.md),
-[`rust/README.md`](rust/README.md), [`go/README.md`](go/README.md).
+Request options mirror `irregex/contract/engine.toml`; transports and tool aliases live in [`../contract/surface.toml`](../contract/surface.toml); analytic rows live in `irregex/contract/analytic.toml`; kinship lives in `relate/contract/kinship.toml`. Each package runs parity tests against those contracts — land contract changes first, then update bindings.

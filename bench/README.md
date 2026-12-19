@@ -1,73 +1,51 @@
-# gist/bench
+# bench
 
-Everything that measures or judges the **`gist` binary**. No engine code lives
-here and no engine microbenchmark does either — those stay with the kernel in
-the sibling `irregex` package, because what they time is code this repo does not
-own. The dividing line is the subject: if a lane needs a compiled `gist` to run,
-it lives here.
+Everything that measures or judges the compiled **`gist` binary**. Kernel microbenchmarks live in the sibling `irregex/bench/` repository because they time code this repo does not own; if a lane needs a built `gist` executable, it lives here.
 
-Sorted by what a folder _proves_, not by the mechanism it proves it about:
+Folders are organized by what they prove rather than by internal mechanism:
 
-| Bucket                                    | What it holds                                                                                                                                                                                                                                                                                                                                     |
-| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`conformance/`](conformance/README.md)   | Fail-closed correctness — **no timing claim lives here**: `gates/` (parity · contract · oracle), `rgsuite/` the `rg` drop-in replay, `diag/` the stderr goldens, `shapes/` the CLI-shape admission matrix, `targets/` the cross-compile matrix. The Layer G retrieval contract is the sibling `relate` repo's, under `relate/bench/conformance/relate/`. |
-| [`dominance/`](dominance/README.md)       | Measured product performance in the world: `races/` the competitor field (`field.sh`) + the multi-tool head-to-heads, `session/` the warm resident-daemon tier, `evaluate/` the operational envelope (lifecycle cost, footprint, scaling, concurrency), `partition/` the `--docs`/`--code`/`--data` lane, minted and gated.                        |
-| [`certificate/`](certificate/README.md)   | The published Dominance-and-Fit claim: `mint/` the mint + layer splicers, `report/` `stats.py` + the layer report writers, `guard/` roster/artifact/release/ratio checks, `ledger/` the mint history, `artifact/` the **frozen** published receipts.                                                                                              |
-| `rungs/`                                  | Per-mechanism proofs about the product rather than the engine — currently `warden/`, which prices what the resident memory ceiling costs.                                                                                                                                                                                                         |
-| [`apparatus/`](apparatus/README.md)       | Not a claim: the `gist-bench` binary the timed lanes drive (`harness/`), the corpus the races run over (`corpora/`), and the sibling resolver every gate sources (`roots.sh`).                                                                                                                                                                    |
+| Folder | What it proves |
+| --- | --- |
+| [`conformance/`](conformance/README.md) | Fail-closed correctness with zero timing claims: `gates/` (parity, contract, oracle), `rgsuite/` (`rg` drop-in replay), `diag/` (stderr goldens), `shapes/` (CLI-shape matrix), and `targets/` (cross-compile matrix) |
+| [`dominance/`](dominance/README.md) | Measured product performance: `races/` (competitor head-to-heads), `session/` (warm daemon tier), `evaluate/` (lifecycle, footprint, scaling, concurrency), and `partition/` (`--docs`/`--code`/`--data`) |
+| [`certificate/`](certificate/README.md) | Published Dominance-and-Fit claim: `mint/` runners, `report/` writers and `stats.py`, `guard/` checks, `ledger/` history, and frozen `artifact/` receipts |
+| `rungs/` | Per-mechanism product proofs — currently [`warden/`](rungs/warden/bench.zig), which bounds the resident memory ceiling's per-allocation overhead against `smp_allocator` (3.0 ns/op 8-thread, 4.5 ns/op serial) |
+| [`apparatus/`](apparatus/README.md) | Shared test machinery, not a claim: the `gist-bench` `harness/`, race `corpora/`, and the sibling binary resolver (`roots.sh`) |
 
-## Running the measured lanes
+## Measured lanes
 
-```bash
-zig build lab                                   # gist-bench + warden → zig-out/bin
-zig build -Doptimize=ReleaseFast bench          # corpus build cost + the query slate
+```sh
+zig build lab                                   # build gist-bench + warden → zig-out/bin
+zig build -Doptimize=ReleaseFast bench          # corpus build cost + query slate
 zig build -Doptimize=ReleaseFast verify         # match sets for the rg equality oracle
-zig build -Doptimize=ReleaseFast session        # the warm persistent-client → daemon path
-zig build certify                               # Layer A (add sudo for real cycles)
-zig build flagbench                             # what -i / -n / -v each cost
-zig build sessionprof                           # the warm-session seams, in-process
-zig build warden                                # what the resident memory ceiling costs
+zig build -Doptimize=ReleaseFast session        # warm persistent-client → daemon path
+zig build certify                               # Layer A (add sudo for hardware cycles)
+zig build flagbench                             # per-flag cost (-i / -n / -v)
+zig build sessionprof                           # warm-session seam breakdown
+zig build warden                                # resident memory ceiling overhead budget
 ```
 
-## Running the correctness slate
+## Correctness parity slate
 
-```bash
+Each gate resolves and builds its own binaries via [`apparatus/roots.sh`](apparatus/roots.sh), so no prior `zig build` is required:
+
+```sh
 cd bench/conformance/gates/parity
-bash line_parity.sh          # line-output shape ≡ rg, both engines
-bash unicode_parity.sh       # fold, classes, boundaries, the (?-u) opt-out
-bash index_elision_parity.sh # the index changes speed, never results
-bash phantom_walk_parity.sh  # the snapshot changes syscalls, never results
+bash line_parity.sh          # line-output shape matches rg across engines
+bash unicode_parity.sh       # case folding, classes, boundaries, (?-u)
+bash index_elision_parity.sh # persisted index changes speed, never results
+bash phantom_walk_parity.sh  # snapshot changes syscalls, never results
 bash partition_parity.sh     # --docs/--code/--data are total and disjoint
-bash type_union_parity.sh    # every -t on the line reaches the answer
-bash patterns_corpus_parity.sh  # relate patterns ≡ the gist -l population
+bash type_union_parity.sh    # every -t flag reaches the answer
 ```
 
-Each gate resolves its own binaries through `apparatus/roots.sh` and builds
-what it needs, so none of them assume a prior `zig build`. `patterns_corpus_parity.sh`
-builds the sibling `relate` too, since it oracles one product against the other.
-It is also the one gate whose corpus is an input rather than a fixture it makes,
-so a bare run fails by design; `bench/apparatus/corpora/fetch.sh torture`
-generates a tree that satisfies it offline:
+`patterns_corpus_parity.sh` also builds sibling `relate` to cross-check `relate patterns` against `gist -l`. It requires an explicit corpus input; generate an offline tree with `bench/apparatus/corpora/fetch.sh torture`:
 
-```bash
+```sh
 GIST_CORPUS_ROOT="$PWD/.local/gist-corpora/torture" GIST_PARITY_SLATE=torture \
   bench/conformance/gates/parity/patterns_corpus_parity.sh
 ```
 
-## Where the engine's own numbers live
+## Split with `irregex/bench/`
 
-`irregex/bench/` keeps the three buckets whose subject is the kernel:
-`rungs/` (per-mechanism production proofs — crest, sieve, shuffle, parabix,
-multipattern, sliver, price, census, patternid, automata, sweep), `bounds/`
-(distance from a stated limit — the µarch port bound, the memory roofline, the
-information-theoretic candidate-byte floor), and `apparatus/harness/`, which
-after the split holds only the three shared instruments: the 12-class probe
-registry, the PMU counters, and the bootstrap/Mann-Whitney verdict math. This
-repo's `gist-bench` imports all three as Zig modules through the `irregex`
-dependency, so a competitor race here and an engine rung there map 1:1 by class
-name and are judged by the same statistics.
-
-The binary itself is on this side of the line for a reason that is structural
-rather than editorial: its `session` mode spawns a live `gist serve` daemon, and
-`gist` depends on `irregex` — never the reverse — so the harness cannot sit
-beside the engine it also times.
+`irregex/bench/` owns kernel-only `rungs/`, architectural `bounds/` (port, memory roofline, candidate-byte floor), and the three shared Zig modules (`irregex/bench/apparatus/harness/`: 12-class probe registry, PMU counters, bootstrap/Mann-Whitney math). `gist-bench` imports those modules through the `irregex` dependency so product races and engine rungs share identical class names and statistics while keeping the dependency arrow one-way (`gist` → `irregex`).
